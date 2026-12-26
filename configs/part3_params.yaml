@@ -1,1 +1,12 @@
 
+# Intended parameter overrides for OpenVINS on EuRoC MAV V1_01_easy
+# (Documented for reproducibility on an online ROS 2 Humble system)
+verbosity: "SILENT"
+use_stereo: true
+max_cameras: 2
+num_pts: 150
+feat_rep_msckf: "GLOBAL_3D"
+feat_rep_slam: "GLOBAL_3D"
+calib_cam_intrinsics: true
+calib_cam_extrinsics: true
+calib_cam_timeoffset: true

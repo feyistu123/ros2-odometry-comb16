@@ -1,0 +1,6 @@
+Environment Verification (Ubuntu VirtualBox VM)
+- RAM: 7.8 GiB | Swap: 3.8 GiB
+- ROS 2 Distribution: Humble (/opt/ros/humble)
+- RViz2 Binary: /opt/ros/humble/bin/rviz2
+- Network Access: Offline (no internet inside VirtualBox VM)
+- Pre-installed SLAM / Eval Tools: ros2 CLI, open_vins, cuVSLAM, evo, and EuRoC bags not found locally.
