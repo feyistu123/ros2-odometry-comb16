@@ -1,0 +1,34 @@
+--------------------------------------------------------------------------------
+Loaded 28712 stamps and poses from: /home/feyo/comb16/ros2-odometry-comb16/results/gt_tum.txt
+Loaded 17879 stamps and poses from: /home/feyo/comb16/ros2-odometry-comb16/results/ablation/mono_slam_run1.tum
+--------------------------------------------------------------------------------
+Synchronizing trajectories (nearest_time method)...
+Timestamps are sorted, using binary search for matching.
+Found 17737 of max. 17879 possible matching timestamps between...
+	/home/feyo/comb16/ros2-odometry-comb16/results/gt_tum.txt
+and:	/home/feyo/comb16/ros2-odometry-comb16/results/ablation/mono_slam_run1.tum
+..with max. time diff.: 0.5 (s) and time offset: 0.0 (s).
+--------------------------------------------------------------------------------
+Aligning using Umeyama's method...
+Rotation of alignment:
+[[-0.54469198  0.39887116 -0.73770756]
+ [ 0.23278448 -0.77317447 -0.58992595]
+ [-0.8056811  -0.4930548   0.32829092]]
+Translation of alignment:
+[ 2769.67184292 -5420.28998861  -515.77499928]
+Scale correction: 1.0
+--------------------------------------------------------------------------------
+Compared 17737 absolute pose pairs.
+Calculating APE for rotation angle in degrees pose relation...
+--------------------------------------------------------------------------------
+APE w.r.t. rotation angle in degrees (deg)
+(with SE(3) Umeyama alignment)
+
+       max	179.568701
+      mean	171.770168
+    median	172.383336
+       min	164.483574
+      rmse	171.812000
+       sse	523584949.995897
+       std	3.791163
+

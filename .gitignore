@@ -1,0 +1,23 @@
+# ROS 2 bags and extracted trajectories
+*.db3
+*.bag
+*.tum
+metadata.yaml.bak
+
+# Colcon / workspace artifacts
+build/
+install/
+log/
+
+# Python virtual environments & caches
+evo_venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
