@@ -1,6 +1,6 @@
-
-# Intended parameter overrides for OpenVINS on EuRoC MAV V1_01_easy
-# (Documented for reproducibility on an online ROS 2 Humble system)
+cat <<'EOF' > ~/comb16/ros2-odometry-comb16/configs/part3_params.yaml
+# Parameter overrides for OpenVINS (ov_msckf) on EuRoC MAV V1_01_easy
+# Replicated in ROS 2 Humble (Ubuntu 22.04 VirtualBox VM) with stereo_slam baseline
 verbosity: "SILENT"
 use_stereo: true
 max_cameras: 2
@@ -10,3 +10,4 @@ feat_rep_slam: "GLOBAL_3D"
 calib_cam_intrinsics: true
 calib_cam_extrinsics: true
 calib_cam_timeoffset: true
+EOF

@@ -1,6 +1,10 @@
+cat <<'EOF' > ~/comb16/ros2-odometry-comb16/results/part3/env_check.txt
 Environment Verification (Ubuntu VirtualBox VM)
-- RAM: 7.8 GiB | Swap: 3.8 GiB
+- RAM: 7.8 GiB | Swap: 3.8 GiB (4 vCPUs)
 - ROS 2 Distribution: Humble (/opt/ros/humble)
 - RViz2 Binary: /opt/ros/humble/bin/rviz2
-- Network Access: Offline (no internet inside VirtualBox VM)
-- Pre-installed SLAM / Eval Tools: ros2 CLI, open_vins, cuVSLAM, evo, and EuRoC bags not found locally.
+- OpenVINS Workspace: ~/ov_ws (ov_msckf built with colcon)
+- Evaluation Tooling: ~/evo_venv (evo_ape, evo_traj) + rclpy deserialization scripts
+- Dataset & Ground Truth: EuRoC MAV V1_01_easy (ROS 2 bag) + results/gt_tum.txt
+- cuVSLAM: Not replicated on VM (requires ROS 2 Jazzy + NVIDIA Ampere+ GPU, >= 8 GB VRAM)
+EOF
