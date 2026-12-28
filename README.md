@@ -8,14 +8,11 @@ Lecture 4 assignment repository for **Combination 16** (*Introduction to Robotic
 ## Video Links & Deliverables
 
 - **Recorded Run Video (RViz2 / OpenVINS Demo):** https://drive.google.com/drive/folders/1h3OSVnowvVbqiu-yejZDLHZMpHBfyujK?usp=sharing
-- **Presentation Video Recording:** `TODO: ADD_PRESENTATION_VIDEO_LINK`
 - **Technical Report:** https://github.com/feyistu123/ros2-odometry-comb16/tree/main/report (finalized pdf and figures)
 
 ## Source Code & Raw Data Repositories
 
 - **OpenVINS Repository:** https://github.com/rpng/open_vins
-- **cuVSLAM Library Repository:** https://github.com/nvidia-isaac/cuVSLAM
-- **Isaac ROS Visual SLAM (ROS 2 wrapper):** https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_visual_slam
 - **EuRoC MAV Dataset (ETH Zurich ASL):** https://projects.asl.ethz.ch/datasets/euroc-mav/ (`V1_01_easy` ASL dataset + ground truth)
 
 ## Repository Layout
